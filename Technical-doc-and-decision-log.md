@@ -36,3 +36,5 @@
 On `pios sync`, the leader copy its own shared `config.ini` to the units' shared `config.ini`, _and_ it ships the local `config.ini` to each unit. Thus the leader stores and deploys the local `config.ini`, named `config{unit}.ini`. All configs should be editable in the UI (this is why we need to store the local configs on the leader). <del>In development however, the leader ships the version in git. This needs to be fixed for production.</del> 
 
 18. Changing name to `pioreactor`, including in the MQTT prefix. This better describes the project. Previously `mba` is now `pios` and `mb` is now `pio`.
+
+19. I think I need a `units` table in the database..
