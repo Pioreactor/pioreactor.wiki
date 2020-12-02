@@ -1,0 +1,33 @@
+### Worker commands
+Interacting with the PioreactorApp on the worker are through the `pio` command line tool. Available arguments are:
+
+```
+  logs
+  run
+```
+
+ - `pio logs` will produce a stream of recent logs events. Logs are stored in `/var/log/pioreactor.log`
+ - `pio run JOB` will run the `JOB`. Each job has specific command line arguments. Always available are:
+    - `-b`: run in background 
+    - `-vv`: run with verbose output
+
+### Leader commands 
+
+The leader computer interacts with the worker computers using the `pios` command. Unless otherwise noted, the `pios` will target all worker computers (see `--units` to change this). Available commands on the leader computer are the following:
+
+```
+  kill
+  run
+  sync
+  sync-configs
+```
+ - `pios kill PROCESS`: terminate the process `PROCESS` on the workers. Ex: `pios kill python` or `pios kill io_controlling`
+ - `pios run JOB`: on each worker, run the job `JOB` in the background. Job specific arguments can be specified after. Ex: `pios run add_media --ml 1`
+ - `pios sync`: pull the latest code from the `pioreactor` repository on each unit, install the latest code, and deploy the config.ini files. 
+ - `pios sync-configs`: deploy the config.ini files to workers.
+
+In each of the above commands, the specific workers can be invoked with `--units` (which can be used multiple times. Ex: `pios run stirring --units 1 --units 2`. 
+
+`-y` will skip user confirmation of the command to run. 
+
+
