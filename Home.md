@@ -1,1 +1,0 @@
-The Pioreactor is an open-source, affordable, and extensible bioreactor platform. The goal is to enable biologists, educators, DIYers, biohackers, and enthusiasts to be able to reliably control microorganisms. The software provides a constant stream of data that can be visualized in the PioreactorUI, or that custom apps can be built on top of.  
