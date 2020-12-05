@@ -37,4 +37,7 @@ On `pios sync`, the leader copy its own shared `config.ini` to the units' shared
 
 18. Changing name to `pioreactor`, including in the MQTT prefix. This better describes the project. Previously `mba` is now `pios` and `mb` is now `pio`.
 
-19. I think I need a `units` table in the database..
+19. I think I need a `units` table in the database. 
+
+20. **[Performance]** Originally, the CLI did something pretty hacky: shelling out to a new python process. This was crazy and had a large start up time (`time pio run` took ~10s on a RpiZ). I fixed this by using `click` more correctly, hide slow imports (like numpy) inside functions (this is technical debt though), reduced network calls to MQTT, and reduced loading configs. This got `time pio run` to about ~4 seconds. I'm currently stuck at this while `setup.py install` vs `pip install` and specifically the former calling `pkg_resources` which takes seconds to load. Until I figure out how to use `pip` to correctly install the CLI, I found a hack here: https://github.com/ninjaaron/fast-entry_points. This gets my CLI to about 1.6s on the RpiZ - fast enough to use. 
+
