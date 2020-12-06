@@ -3,13 +3,13 @@ Interacting with the PioreactorApp on the worker are through the `pio` command l
 
 ```
   logs
+  kill
   run
 ```
 
  - `pio logs` will produce a stream of recent logs events. Logs are stored in `/var/log/pioreactor.log`
- - `pio run JOB` will run the `JOB`. Each job has specific command line arguments. Always available are:
-    - `-b`: run in background 
-    - `-vv`: run with verbose output
+ - `pio kill JOB` will safely terminate a `JOB`.  
+ - `pio run JOB` will run the `JOB`. Each job has specific command line arguments.
 
 ### Leader commands 
 
