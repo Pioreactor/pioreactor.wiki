@@ -19,8 +19,10 @@ The Pioreactor refers to the hardware that houses the micro-organisms, the Raspb
 
 PioreactorApp is an application that lives inside the RaspberryPi and interfaces with the electronics on the bioreactors. It controls the configuration of bioreactors individually and in concert. The PioreactorApp also handles the data flow, webserver for PioreactorUI, and exposes an API for other apps to control the bioreactors. 
 
-![](https://i.imgur.com/Glal3bb.png)
+<img width="400" src="https://i.imgur.com/Glal3bb.png">
 
 ### PioreactorUI
 
 The PioreactorUI is a web server that users can use to create experiments, monitor progress, and control each aspect of a bioreactor. 
+
+<img width="900" alt="Screen Shot 2020-12-07 at 2 59 11 PM" src="https://user-images.githubusercontent.com/884032/101398914-c66cba00-389c-11eb-967c-e81bf2195a94.png">
