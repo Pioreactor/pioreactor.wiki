@@ -1,5 +1,7 @@
+For those interesting, you can use the command line to interact with the Pioreactors. This is called the command line interface (CLI). Log onto either the leader or worker and you can execute the following:  
+
 ### Worker commands
-Interacting with the PioreactorApp on the worker are through the `pio` command line tool. Available arguments are:
+Interacting with the Pioreactor on the worker are through the `pio` command line tool. Available arguments are:
 
 ```
   logs
