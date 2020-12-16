@@ -11,7 +11,7 @@ The Sleep IO algorithm is the simplest algorithm: doing nothing. The algorithm w
  - 2 peristaltic pumps:
    - 1 media pump
    - 1 waste pump
- - 2 containers with luer attachments
+ - 2 liquid containers with luer attachments
    - 1 labelled "waste"
    - 1 labelled "media"
 
@@ -24,10 +24,25 @@ The chemostat algorithm is the second simplest IO algorithm. Every `duration` mi
  - 2 peristaltic pumps:
    - 1 media pump
    - 1 waste pump
- - 2 containers with luer attachments
+ - 2 liquid containers with luer attachments
    - 1 labelled "waste"
    - 1 labelled "media"
 
 First, what is a turbidostat? A turbidostat ("turbidity-static") tries to keep the turbidity (also called optical density, or OD), constant over time. This is usually accomplished by taking frequent measurements of the turbidity, and performing a set media/waste pump cycle when the optical density exceeds some `target OD`. The Pioreactor improves upon this simple procedure by introducing a dynamic controller that will control _how much_ volume to exchange upon each cycle. This means that there needs to be no manual tuning after starting the algorithm. (Traditional turbidostats need to be tuned to adapt to the growth of the culture: either the volume exchanged or the frequency of exchanges). A `max volume` parameter needs to be set, and the PID Turbidostat algorithm will choose some value between 0 and `max volume`, and run a cycle every `duration` minutes. 
 
+
+## PID Morbidostat
+**Requires:**
+ - 3 peristaltic pumps:
+   - 1 media pump
+   - 1 waste pump
+   - 1 alt. media pump
+ - 3 liquid containers with luer attachments
+   - 1 labelled "waste"
+   - 1 labelled "media"
+   - 1 labelled "alt media"
+
+By introducing another pump (labelled "alt media"), another dimension of experiments opens up. We can exploit the short-time scale of adaption in microbes to evolve the culture from thriving in the original media to thriving in the alternative media, or some point inbetween the two. Think of it as slowly shifting the environment between the two media stocks so that the microbes are under constant evolutionary pressure. This is where the name morbidostat is from: "morbid-static". There are many use cases of this, outlined in our documentation on [directed evolution](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-directed-evolution).  
+
+In the Pioreactor software, the transition between environments is controlled by observing the growth rate, and artificially keeping it suppressed by dynamically adjusting the ratio between the original media and the alternative media. 
 
