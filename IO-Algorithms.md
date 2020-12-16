@@ -1,5 +1,11 @@
 When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. In the below descriptions, values highlighted `like so` are configurable. 
 
+- [Sleep](#sleep)
+- [Chemostat](#chemostat)
+- [PID Turbidostat](#pid-turbidostat)
+- [PID Morbidostat](#pid-morbidostat)
+
+
 ## Sleep
 **Requires:**
 None
@@ -44,5 +50,5 @@ First, what is a turbidostat? A turbidostat ("turbidity-static") tries to keep t
 
 By introducing another pump (labelled "alt media"), another dimension of experiments opens up. We can exploit the short-time scale of adaption in microbes to evolve the culture from thriving in the original media to thriving in the alternative media, or some point inbetween the two. Think of it as slowly shifting the environment between the two media stocks so that the microbes are under constant evolutionary pressure. This is where the name morbidostat is from: "morbid-static". There are many use cases of this, outlined in our documentation on [directed evolution](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-directed-evolution).  
 
-In the Pioreactor software, the transition between environments is controlled by observing the growth rate, and artificially keeping it suppressed by dynamically adjusting the ratio between the original media and the alternative media. 
+In the Pioreactor software, the transition between environments is controlled by observing the growth rate, and artificially keeping it suppressed (set to be `target growth rate`) by dynamically adjusting the ratio between the original media and the alternative media when a pump cycle is run. A pump cycle is run every `duration` minutes. Another parameter is the `target OD`, which should be low to keep the culture in a state of nutrient abundance (so that the _primary_ evolutionary pressure is the alternative media adaptation). 
 
