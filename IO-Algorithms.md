@@ -1,4 +1,4 @@
-When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. In the below descriptions, values highlighted `like so` are configurable. 
+When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. The Pioreactor is preprogrammed with the following IO algorithms. In the below algorithms, values highlighted `like so` are configurable. 
 
 - [Sleep](#sleep)
 - [Chemostat](#chemostat)
@@ -21,7 +21,7 @@ The Sleep IO algorithm is the simplest algorithm: doing nothing. The algorithm w
    - 1 labelled "waste"
    - 1 labelled "media"
 
-The chemostat algorithm is the second simplest IO algorithm. Every `duration` minutes, the media and waste pumps run and exchange `volume` (mL) of liquid inside the Pioreactor. Initially, the culture is growing and consuming nutrients and energy. Eventually, a nutrient will become scarce and will stalling growing (and consuming). Upon a pump refresh, this _growth-limiting_ nutrient becomes abundant once again, and the culture can grow, up until consuming all of it again and stalling growth. Hence, eventually the culture enters into a nutrient _near_-equilibrium (hence the term "chemostat", for "chemical-static"). However, more long-term, because the culture is under an evolutionary pressure to grow, adaptions will occur that will improve the acquisition or utilization of the growth-limiting nutrient.
+The chemostat algorithm is the second simplest IO algorithm. Every `duration` minutes, the media and waste pumps run and exchange `volume` (mL) of liquid inside the Pioreactor. Initially, the culture is growing and consuming nutrients and energy. Eventually, a nutrient will become scarce and will stall growing. Upon a pump refresh, this _growth-limiting_ nutrient becomes abundant once again, and the culture can grow, up until consuming all of it again and stalling growth. Thus, the bioreactor enters into a nutrient _near_-equilibrium (hence the term "chemostat", for "chemical-static"). However, more long-term, because the culture is under an evolutionary pressure to grow, adaptions will occur that will improve the acquisition or utilization of the growth-limiting nutrient.
 
 
 
