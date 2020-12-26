@@ -19,3 +19,13 @@ This gives us a few different possible topologies of what your cluster of Piorea
 3. You can also choose not to have the leader be a worker. This is useful if you have a spare RaspberryPi without the Pioreactor hardware, or the number of Pioreactors grows large and you wish to keep one out of the worker inventory. 
 
 ![leader not worker](https://user-images.githubusercontent.com/884032/103158281-eac80200-4789-11eb-9acc-4fc680d180b9.png)
+
+### How to edit roles
+
+To tell the cluster which computer is the leader, you edit the `config.ini`'s `leader_hostname` section (under `network.topology`):
+
+![where to edit the leader](https://user-images.githubusercontent.com/884032/103158348-b43eb700-478a-11eb-80d9-883458107f31.png)
+
+Inventory is assigned in `config.ini` under `inventory`: 
+
+![](https://user-images.githubusercontent.com/884032/103158311-5316e380-478a-11eb-9425-6bb0df079d58.png)
