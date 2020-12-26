@@ -2,6 +2,8 @@ Pioreactors are able to be used as individual units, or in concert with other Pi
 
 A leader will communicate and control the all _workers_ (non-leader Pioreactors) in the _inventory_. The inventory is a list, defined in `config.ini`, of available workers. For example, when you want to remove a Pioreactor from your cluster temporarily, you can define it as not part of your available inventory in `config.ini`.
 
+![](https://user-images.githubusercontent.com/884032/103158311-5316e380-478a-11eb-9425-6bb0df079d58.png)
+
 For single Pioreactors, the leader is also the (only) worker. When used in concert with others, a leader can be assigned (and need not be a worker). 
 
 This gives us a few different possible topologies of what your cluster of Pioreactor(s) might look like. 
