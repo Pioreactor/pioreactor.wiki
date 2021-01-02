@@ -1,4 +1,4 @@
-For those interesting, you can use the command line to interact with the Pioreactors. This is called the command line interface (CLI). Log onto either the leader or worker and you can execute the following:  
+For those interesting, you can use the command line to interact with the Pioreactors. This is called the command line interface (CLI). Log onto either the [leader or worker](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory) and you can execute the following commands.  
 
 ### Worker commands
 Interacting with the Pioreactor on the worker are through the `pio` command line tool. Available arguments are:
@@ -11,7 +11,7 @@ Interacting with the Pioreactor on the worker are through the `pio` command line
 
  - `pio logs` will produce a stream of recent logs events. Logs are stored in `/var/log/pioreactor.log`
  - `pio kill JOB` will safely terminate a `JOB`.  
- - `pio run JOB` will run the `JOB`. Each job has specific command line arguments.
+ - `pio run JOB <options>` will run the `JOB`. Each job has specific command line arguments.
 
 ### Leader commands 
 
@@ -36,5 +36,6 @@ The leader also has their own unique set of `pio` commands (these commands do no
 
  - `pio db`: open the sqlite3 CLI of the Pioreactor database
  - `pio mqtt`: tail the MQTT broker. 
+ - `pio run <jobname>`: run a leader-specific job (ex: `log_aggregating`)
 
 
