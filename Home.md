@@ -23,6 +23,5 @@ PioreactorApp is an application that lives inside the RaspberryPi and interfaces
 
 ### PioreactorUI
 
-The PioreactorUI is a web server that users can use to create experiments, monitor progress, and control each aspect of a bioreactor. 
+The PioreactorUI is a web interface that users can use to create experiments, monitor progress, and control each aspect of Pioreactors. 
 
-<img width="900" alt="Screen Shot 2020-12-07 at 2 59 11 PM" src="https://user-images.githubusercontent.com/884032/101398914-c66cba00-389c-11eb-967c-e81bf2195a94.png">
