@@ -15,7 +15,7 @@ Interacting with the Pioreactor on the worker are through the `pio` command line
 
 ### Leader commands 
 
-The leader computer interacts with the worker computers using the `pios` command. Unless otherwise noted, the `pios` will target all worker computers (see `--units` to change this). Available commands on the leader computer are the following:
+The leader computer interacts with the worker computers using the `pios` command. Unless otherwise noted, the `pios` will target all worker computers (see `--units` to change this). Available `pios` commands on the leader computer are the following:
 
 ```
   kill
@@ -31,5 +31,10 @@ The leader computer interacts with the worker computers using the `pios` command
 In each of the above commands, the specific workers can be invoked with `--units` (which can be used multiple times. Ex: `pios run stirring --units 1 --units 2`. 
 
 `-y` will skip user confirmation of the command to run. 
+
+The leader also has their own unique set of `pio` commands (these commands do not interact with the workers): 
+
+ - `pio db`: open the sqlite3 CLI of the Pioreactor database
+ - `pio mqtt`: tail the MQTT broker. 
 
 
