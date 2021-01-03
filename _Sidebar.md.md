@@ -1,4 +1,14 @@
-- test 
-  - test2
-  - test3 
-  - https://github.com/Pioreactor/pioreactor/wiki/Technical-doc-and-decision-log
+- Getting Started
+  - [What is a Pioreactor](https://github.com/Pioreactor/pioreactor/wiki)
+  - [Leaders, workers, and inventory](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory)
+  - [Customizing the UI](https://github.com/Pioreactor/pioreactor/wiki/Customizing-the-Experiment-Overview-and-Relabelling-Pioreactors)
+  - [IO Algorithms](https://github.com/Pioreactor/pioreactor/wiki/IO-Algorithms)
+  - [FAQs](https://github.com/Pioreactor/pioreactor/wiki/FAQs-and-%22How-do-I%22s)
+- Use cases
+  - [Science educators who want to show their students hands on biology](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-science-educators-who-want-to-show-their-students-hands-on-biology)
+  - [Starter cultures for homebrew](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-Starter-cultures-for-homebrew)
+  - [Directed evolution of microbes](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-directed-evolution)
+- Advanced docs
+  - [Architecture](https://github.com/Pioreactor/pioreactor/wiki/Architecture)
+  - [Command line interface](https://github.com/Pioreactor/pioreactor/wiki/Command-line-interface)
+  - [Technical docs and decision log](https://github.com/Pioreactor/pioreactor/wiki/Technical-doc-and-decision-log)
