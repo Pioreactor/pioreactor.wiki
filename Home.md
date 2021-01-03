@@ -8,7 +8,11 @@ The Pioreactor is an open-source, affordable, and extensible bioreactor platform
 
 We hope to empower the next generation of builders, similar to the RaspberryPi's influence on our imagination (in fact, at the core of our hardware _is_ a RaspberryPi). However, the builders in mind are those who are looking to use biology, or computer science, or both, to achieve their goals. For research, the affordable price point enables fleets of Pioreactors to study large experiment spaces. For educators and students, the Pioreactor is a learning tool to study a wide variety of microbiology, electrical engineering, and computer science principles. For enthusiasts, the control and extensibility of the Pioreactor gives them a platform to build their next project on-top of. 
 
+## Looking for help?
 
+Contact us at `support@pioreactor.com`
+
+## Components
 
 ### Pioreactor
 
