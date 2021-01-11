@@ -6,6 +6,8 @@ A leader will communicate and control the all _workers_ (non-leader Pioreactors)
 
 For single Pioreactors, the leader is also the (only) worker. When used in concert with others, a leader can be assigned (and need not be a worker). 
 
+### Possible cluster topologies
+
 This gives us a few different possible topologies of what your cluster of Pioreactor(s) might look like. 
 
 1. The simplest topology is when you have a single Pioreactor, and so the leader is the only worker. 
