@@ -13,7 +13,7 @@ The following requires
     1. An empty file called `ssh`
     2. A file called `wpa_supplicant.conf` with the following contents:
 ```
-country=CA # Your 2-digit country code, ex: CA, GB, US
+country=CA # Your 2-digit country code, ex: CA, GB, US, ...
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 network={
     ssid="<your wifi network name>"
@@ -25,7 +25,7 @@ network={
 5. Plug the power cord into your RaspberryPi in. The red/green LEDs should light up. 
 6. 
    - If using your command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry`
-   - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `user`: `pi`, `password`: `raspberry`, `port`: `22`, and host: `raspberrypi.local`.
+   - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `user`: `pi`, `password`: `raspberry`, `port`: `22`, and `host name`: `raspberrypi.local`.
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
