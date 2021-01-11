@@ -31,7 +31,7 @@ network={
 
 ### Setting up the Pioreactor software on the RaspberryPi
 
-You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). Run one of the following:
+You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). `Copy` and `paste` one of the following into your RaspberryPi's command line: 
 
  - **Leader is a worker**: 
 ```
@@ -41,7 +41,6 @@ wget -O install_pioreactor_leader_as_worker.sh https://gist.githubusercontent.co
  - **Leader only**
 ```
 wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
-
 ```
  - **Worker only**
 ```
