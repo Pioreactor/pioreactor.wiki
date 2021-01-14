@@ -36,7 +36,7 @@ network={
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
-You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). `Copy` and `paste` one of the following into your RaspberryPi's command line: 
+You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). `Copy` and `paste` one of the following into your RaspberryPi's command line. Note that you will be prompted to enter a new permanent name for the Pioreactor. For this initial Pioreactor (which will by default be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`.  
 
  - Leader is a worker: 
 ```
@@ -50,7 +50,7 @@ wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDa
 
 ### Adding workers to your cluster
 
-After you have an initial Pioreactor, adding new Pioreactor's to your cluster is simple. On the *Pioreactors* page in the Pioreactor webapp, click the "Add new Pioreactor" button in the top right:
+After you have an initial Pioreactor, adding new Pioreactors to your cluster is simple. On the *Pioreactors* page in the Pioreactor webapp, click the "Add new Pioreactor" button in the top right:
 ![add new pioreactor button](https://user-images.githubusercontent.com/884032/104632720-201a8e00-566c-11eb-9e80-6fb2346411c9.png)
 
 Follow the instructions in the dialog that appears (the first part mimics the instructions above). At the end, choose a permanent name for the new Pioreactor worker. This should be a name that isn't currently in the cluster. Click the button to finish the installation. 
