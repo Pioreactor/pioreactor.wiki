@@ -50,7 +50,9 @@ wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDa
 
 ### Adding workers to your cluster
 
-After you have an initial Pioreactor, adding new Pioreactors to your cluster is simple. On the *Pioreactors* page in the Pioreactor webapp, click the "Add new Pioreactor" button in the top right:
+#### From the web UI
+
+After you have an initial Pioreactor, adding new Pioreactors to your cluster is simple. On the *Pioreactors* page in the PioreactorUI, click the "Add new Pioreactor" button in the top right:
 ![add new pioreactor button](https://user-images.githubusercontent.com/884032/104632720-201a8e00-566c-11eb-9e80-6fb2346411c9.png)
 
 Follow the instructions in the dialog that appears (the first part mimics the instructions above). At the end, choose a permanent name for the new Pioreactor worker. This should be a name that isn't currently in the cluster. Click the button to finish the installation. 
@@ -59,3 +61,6 @@ Follow the instructions in the dialog that appears (the first part mimics the in
 
 After a few minutes, the new Pioreactor should appear on the *Pioreactors* and *Experiment Overview* page. 
 
+#### From the command line
+
+On the leader, the command `pio add-pioreactor <new name>` should install the software onto the computer named `raspberrypi.local` on the network. 
