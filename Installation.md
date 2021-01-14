@@ -6,7 +6,7 @@ The following requires
 4. the Pioreactor hat. 
 5. A computer with internet access and ability to read/write a microSD card.
 
-### Setting up your RaspberryPi
+## Setting up your RaspberryPi
 
  1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
  2. After the verifying step, remove the microSD card, and then put it back into the computer
@@ -26,9 +26,9 @@ network={
 5. Plug the power cord into your RaspberryPi in. The red/green LEDs should light up. 
 
 
-### Setting up the Pioreactor software on the RaspberryPi
+## Setting up the Pioreactor software on the RaspberryPi
 
-#### Initial setup of your cluster
+### Initial setup of your cluster
 
 6. 
    - If using your computer's command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry`
@@ -38,17 +38,17 @@ network={
 
 You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). `Copy` and `paste` one of the following into your RaspberryPi's command line: 
 
- - **Leader is a worker**: 
+ - Leader is a worker: 
 ```
 wget -O install_pioreactor_leader_as_worker.sh https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4df296545be0844ced3855/raw/install_pioreactor_leader_as_worker.sh && bash ./install_pioreactor_leader_as_worker.sh
 ```
 
- - **Leader only**
+ - Leader only
 ```
 wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
 ```
 
-#### Adding workers to your cluster
+### Adding workers to your cluster
 
 After you have an initial Pioreactor, adding new Pioreactor's to your cluster is simple. On the *Pioreactors* page in the Pioreactor webapp, click the "Add new Pioreactor" button in the top right:
 ![add new pioreactor button](https://user-images.githubusercontent.com/884032/104632720-201a8e00-566c-11eb-9e80-6fb2346411c9.png)
