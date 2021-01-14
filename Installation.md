@@ -3,12 +3,13 @@ The following requires
 1. a RaspberryPi, 
 2. a blank microSD card, 
 3. power cord for the RaspberryPi, 
-4. (optionally) the Pioreactor hardware. 
+4. the Pioreactor hat. 
+5. A computer with internet access and ability to read/write a microSD card.
 
 ### Setting up your RaspberryPi
 
- 1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card.
- 2. After the "verifying" step, remove the microSD card, but then put it back in.
+ 1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
+ 2. After the verifying step, remove the microSD card, and then put it back into the computer
  3. In the `boot` folder, add the two files:
     1. An empty file called `ssh`
     2. A file called `wpa_supplicant.conf` with the following contents:
@@ -17,19 +18,23 @@ country=CA # Your 2-digit country code, ex: CA, GB, US, ...
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 network={
     ssid="<your wifi network name>"
-    psk="<your wifi network password"
+    psk="<your wifi network password>"
     key_mgmt=WPA-PSK
 }
 ``` 
 4. Eject the microSD card, and place it into the RaspberryPi.
 5. Plug the power cord into your RaspberryPi in. The red/green LEDs should light up. 
+
+
+### Setting up the Pioreactor software on the RaspberryPi
+
+#### Initial setup of your cluster
+
 6. 
-   - If using your command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry`
+   - If using your computer's command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry`
    - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `user`: `pi`, `password`: `raspberry`, `port`: `22`, and `host name`: `raspberrypi.local`.
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
-
-### Setting up the Pioreactor software on the RaspberryPi
 
 You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). `Copy` and `paste` one of the following into your RaspberryPi's command line: 
 
@@ -42,7 +47,15 @@ wget -O install_pioreactor_leader_as_worker.sh https://gist.githubusercontent.co
 ```
 wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
 ```
- - **Worker only**
-```
-wget -O install_pioreactor_as_worker.sh https://gist.githubusercontent.com/CamDavidsonPilon/08aa165a283fb7af7262e4cb598bf6a9/raw/install_pioreactor_as_worker.sh && bash ./install_pioreactor_as_worker.sh
-```
+
+#### Adding workers to your cluster
+
+After you have an initial Pioreactor, adding new Pioreactor's to your cluster is simple. On the *Pioreactors* page in the Pioreactor webapp, click the "Add new Pioreactor" button in the top right:
+![add new pioreactor button](https://user-images.githubusercontent.com/884032/104632720-201a8e00-566c-11eb-9e80-6fb2346411c9.png)
+
+Follow the instructions in the dialog that appears (the first part mimics the instructions above). At the end, choose a permanent name for the new Pioreactor worker. This should be a name that isn't currently in the cluster. Click the button to finish the installation. 
+
+![enter new name](https://user-images.githubusercontent.com/884032/104633581-586e9c00-566d-11eb-9ea9-cffbf55d7303.png)
+
+After a few minutes, the new Pioreactor should appear on the *Pioreactors* and *Experiment Overview* page. 
+
