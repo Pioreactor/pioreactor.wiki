@@ -3,7 +3,6 @@ The following requires
 1. a RaspberryPi, 
 2. a blank microSD card, 
 3. power cord for the RaspberryPi, 
-4. the Pioreactor hat. 
 5. A computer with internet access and ability to read/write a microSD card.
 
 ## Setting up your RaspberryPi
