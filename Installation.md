@@ -13,9 +13,9 @@ If you RaspberryPi is already set up, you can skip this step and move to `Settin
 ![other OS](https://user-images.githubusercontent.com/884032/104867593-372cda80-590f-11eb-9021-45d5640bdee3.png)
 ![RPi lite](https://user-images.githubusercontent.com/884032/104867592-36944400-590f-11eb-9012-02d017f814b6.png)
 
- 2. After the verifying step, remove the microSD card, and then put it back into the computer
- 3. In the `boot` folder, add the two files:
-    1. An empty file called `ssh` (Note: no file extension)
+ 2. After the verifying step, remove the microSD card, but then put it back into the computer (we have more to edit on it). 
+ 3. In the microSD's main folder (called `boot`), add the following two files:
+    1. An empty file called `ssh` (Note: there is no file extension)
     2. A file called `wpa_supplicant.conf` with the following contents:
 ```
 country=CA # Your 2-digit country code, ex: CA, GB, US, ...
@@ -40,7 +40,7 @@ network={
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
-You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). `Copy` and `paste` one of the following into your RaspberryPi's command line. Note that you will be prompted to enter a new permanent name for the Pioreactor. For this initial Pioreactor (which will by default be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`.  
+You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). *Copy and paste* one of the following into your RaspberryPi's command line. **Important:** you will be prompted to enter a new permanent name for the Pioreactor. For this initial Pioreactor (which will by default be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`.  
 
  - Leader is a worker: 
 ```
