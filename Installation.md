@@ -44,12 +44,12 @@ You can decide on your Pioreactor cluster - it may be helpful to review the diff
 
  - Leader is a worker: 
 ```
-wget -O - https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4df296545be0844ced3855/raw/install_pioreactor_leader_as_worker.sh | bash
+wget -O install_pioreactor_leader_as_worker.sh https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4df296545be0844ced3855/raw/install_pioreactor_leader_as_worker.sh && bash ./install_pioreactor_leader_as_worker.sh
 ```
 
  - Leader only
 ```
-wget -O - https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh | bash
+wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
 ```
 
 After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `<you Pioreactors permanent name>.local` in a web brower on your network to visit the UI. 
