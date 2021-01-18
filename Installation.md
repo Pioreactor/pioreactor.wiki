@@ -10,6 +10,9 @@ The following requires
 If you RaspberryPi is already set up, you can skip this step and move to `Setting up the Pioreactor software on the RaspberryPi` below. 
 
  1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
+![other OS](https://user-images.githubusercontent.com/884032/104867593-372cda80-590f-11eb-9021-45d5640bdee3.png)
+![RPi lite](https://user-images.githubusercontent.com/884032/104867592-36944400-590f-11eb-9012-02d017f814b6.png)
+
  2. After the verifying step, remove the microSD card, and then put it back into the computer
  3. In the `boot` folder, add the two files:
     1. An empty file called `ssh` (Note: no file extension)
