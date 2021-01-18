@@ -11,7 +11,7 @@ The following requires
  1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
  2. After the verifying step, remove the microSD card, and then put it back into the computer
  3. In the `boot` folder, add the two files:
-    1. An empty file called `ssh`
+    1. An empty file called `ssh` (Note: no file extension)
     2. A file called `wpa_supplicant.conf` with the following contents:
 ```
 country=CA # Your 2-digit country code, ex: CA, GB, US, ...
@@ -31,7 +31,7 @@ network={
 ### Initial setup of your cluster
 
 6. 
-   - If using your computer's command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry`
+   - If using your computer's command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry` (Note: since it is a password, it won't show up when you type characters - that's normal)
    - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `user`: `pi`, `password`: `raspberry`, `port`: `22`, and `host name`: `raspberrypi.local`.
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
