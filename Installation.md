@@ -7,6 +7,8 @@ The following requires
 
 ## Setting up your RaspberryPi
 
+If you RaspberryPi is already set up, you can skip this step and move to `Setting up the Pioreactor software on the RaspberryPi` below. 
+
  1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
  2. After the verifying step, remove the microSD card, and then put it back into the computer
  3. In the `boot` folder, add the two files:
