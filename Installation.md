@@ -32,7 +32,7 @@ network={
 ### Initial setup of your cluster
 
 6. 
-   - If using your computer's command line, type `ssh pi@raspberrypy.local`. When prompted for a password, enter `raspberry` (Note: since it is a password, it won't show up when you type characters - that's normal)
+   - If using your computer's command line, type `ssh pi@raspberrypi.local`. When prompted for a password, enter `raspberry` (Note: since it is a password, it won't show up when you type characters - that's normal)
    - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `user`: `pi`, `password`: `raspberry`, `port`: `22`, and `host name`: `raspberrypi.local`.
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
