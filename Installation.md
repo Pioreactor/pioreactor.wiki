@@ -11,6 +11,7 @@ If you RaspberryPi is already set up, you can skip this step and move to `Settin
 
  1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
 ![other OS](https://user-images.githubusercontent.com/884032/104867593-372cda80-590f-11eb-9021-45d5640bdee3.png)
+----
 ![RPi lite](https://user-images.githubusercontent.com/884032/104867592-36944400-590f-11eb-9012-02d017f814b6.png)
 
  2. After the verifying step, remove the microSD card, but then put it back into the computer (we have more to edit on it). 
