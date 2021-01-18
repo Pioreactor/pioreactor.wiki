@@ -52,6 +52,8 @@ wget -O install_pioreactor_leader_as_worker.sh https://gist.githubusercontent.co
 wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
 ```
 
+After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `<you Pioreactors permanent name>.local` in a web brower on your network to visit the UI. 
+
 ### Adding workers to your cluster
 
 #### From the web UI
