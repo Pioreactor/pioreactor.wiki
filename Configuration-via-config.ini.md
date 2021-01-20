@@ -8,6 +8,6 @@ All the `.ini` files come from the leader unit. They are stored in `/home/pi/.pi
 
 One can programmatically, or by hand, edit the `config_<unitName>.ini` files to create varying parameters in an experiment. Running `pios sync-config` will deploy the config files. 
 
-### How to edit the configuration files from PioreactorUI?
+### How to edit the configuration files from PioreactorUI
 
 In the PioreactorUI, the sidebar contains a link to `Edit config.ini`. From there, any `config.ini` file can be edit. Clicking [Save] will save the new configuration _and_ will deploy the new configuration to the proper Pioreactor unit. 
