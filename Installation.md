@@ -39,13 +39,13 @@ network={
 
 ## Setting up the Pioreactor software on the RaspberryPi
 
-If you are looking to add your new Pioreactor to an *existing* cluster of Pioreactors, see section [https://github.com/Pioreactor/pioreactor/wiki/Installation/_edit#adding-workers-to-your-cluster] below. To start a new cluster, start below:
+If you are looking to add your new Pioreactor to an *existing* cluster of Pioreactors, see section [https://github.com/Pioreactor/pioreactor/wiki/Installation/_edit#adding-workers-to-your-cluster] below. To start a new cluster (even a cluster of a single Pioreactor!), start below:
 
 ### Initial setup of your cluster
 
 6. After a minute or so, your RaspberryPi should be successfully connected to your Wifi network. 
    - If using your computer's command line, type `ssh pi@raspberrypi.local`. When prompted for a password, enter `raspberry` (Note: since it is a password, it won't show up when you type characters - that's normal)
-   - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `port`: `22`, and `host name`: `raspberrypi.local`. When prompted, used the credientials `user`: `pi`, `password`: `raspberry`.
+   - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `port`: `22`, and `host name`: `raspberrypi.local`. When prompted, used the credentials `user`: `pi`, `password`: `raspberry`.
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
