@@ -7,12 +7,15 @@ The following requires
 
 ## Setting up your RaspberryPi
 
-If you RaspberryPi is already set up, you can skip this step and move to `Setting up the Pioreactor software on the RaspberryPi` below. 
+
+If your RaspberryPi is already set up, you can skip this step and move to [Setting up the Pioreactor software on the RaspberryPi](https://github.com/Pioreactor/pioreactor/wiki/Installation#setting-up-the-pioreactor-software-on-the-raspberrypi) below. 
+
 
  1. Using the [RaspberryPi Imager](https://www.raspberrypi.org/software/) for your operating system, burn the `RaspberryPi OS Lite` on to your microSD card. 
-![other OS](https://user-images.githubusercontent.com/884032/104867593-372cda80-590f-11eb-9021-45d5640bdee3.png)
+
+[[https://user-images.githubusercontent.com/884032/104867593-372cda80-590f-11eb-9021-45d5640bdee3.png|width=600px]]
 ----
-![RPi lite](https://user-images.githubusercontent.com/884032/104867592-36944400-590f-11eb-9012-02d017f814b6.png)
+[[https://user-images.githubusercontent.com/884032/104867592-36944400-590f-11eb-9012-02d017f814b6.png|width=600px]]
 
  2. After the verifying step, remove the microSD card, but then put it back into the computer (we have more to edit on it). 
  3. In the microSD's main folder (called `boot`), add the following two files:
@@ -61,11 +64,11 @@ After installation completes, the RaspberryPi will reboot. After a few moments, 
 
 After you have an initial Pioreactor, adding new Pioreactors to your cluster is simple. On the *Pioreactors* page in the PioreactorUI, click the "Add new Pioreactor" button in the top right:
 
-![add new pioreactor button](https://user-images.githubusercontent.com/884032/104632720-201a8e00-566c-11eb-9e80-6fb2346411c9.png)
+[[https://user-images.githubusercontent.com/884032/104632720-201a8e00-566c-11eb-9e80-6fb2346411c9.png|width=200px]]
 
 Follow the instructions in the dialog that appears (the first part mimics the instructions above). At the end, choose a permanent name for the new Pioreactor worker. This should be a name that isn't currently in the cluster. Click the button to finish the installation. 
 
-![enter new name](https://user-images.githubusercontent.com/884032/104633581-586e9c00-566d-11eb-9ea9-cffbf55d7303.png)
+[[https://user-images.githubusercontent.com/884032/104633581-586e9c00-566d-11eb-9ea9-cffbf55d7303.png|width=800px]]
 
 After a few minutes, the new Pioreactor should appear on the *Pioreactors* and *Experiment Overview* page. 
 
