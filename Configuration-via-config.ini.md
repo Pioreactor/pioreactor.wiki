@@ -1,6 +1,6 @@
 Configuration of the Pioreactors is through `.ini` files. On the worker RaspberryPis, these live in `/home/pi/.pioreactor`. There are two `.ini` files: a shared `config.ini` and a unit-specific `unit_config.ini` file. The `config.ini` file is the same across all units. The `unit_config.ini` can be blank, or can have settings that overwrite those found in the shared `config.ini`. See image below:
 
-![](https://i.imgur.com/g8dDdhZ.png)
+[[https://i.imgur.com/g8dDdhZ.png|width=650px]]
 
 ### How to edit the configuration files from the PioreactorApp and command line.
 
