@@ -1,15 +1,4 @@
-Table of Contents
-=================
-
-      * [Setting up your RaspberryPi](#setting-up-your-raspberrypi)
-      * [Setting up the Pioreactor software on the RaspberryPi](#setting-up-the-pioreactor-software-on-the-raspberrypi)
-         * [Initial setup of your cluster](#initial-setup-of-your-cluster)
-         * [Adding workers to your cluster](#adding-workers-to-your-cluster)
-            * [From the web UI](#from-the-web-ui)
-            * [From the command line](#from-the-command-line)
-      * [Troubleshooting](#troubleshooting)
-
-
+#Installation
 
 
 To get started with your Pioreactor, we'll first need to install the required software. 
