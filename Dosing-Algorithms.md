@@ -1,3 +1,5 @@
+## Dosing Algorithms
+
 When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. The Pioreactor is preprogrammed with the following dosing algorithms. In the below algorithms, values highlighted `like so` are configurable. 
 
 - [Sleep](#sleep)
@@ -6,13 +8,13 @@ When pairing the Pioreactor with dosing pumps, there are new capabilities and ex
 - [PID Morbidostat](#pid-morbidostat)
 
 
-## Sleep
+### Sleep
 **Requires:**
 None
 
 The Sleep algorithm is the simplest algorithm: doing nothing. The algorithm will still "wake up" every `duration` minutes, but does nothing. 
 
-## Chemostat
+### Chemostat
 **Requires:**
  - 2 peristaltic pumps:
    - 1 media pump
@@ -25,7 +27,7 @@ The chemostat algorithm is the second simplest dosing algorithm. Every `duration
 
 
 
-## PID Turbidostat
+### PID Turbidostat
 **Requires:**
  - 2 peristaltic pumps:
    - 1 media pump
@@ -37,7 +39,7 @@ The chemostat algorithm is the second simplest dosing algorithm. Every `duration
 First, what is a turbidostat? A turbidostat ("turbidity-static") tries to keep the turbidity (also called optical density, or OD), constant over time. This is usually accomplished by taking frequent measurements of the turbidity, and performing a set media/waste pump cycle when the optical density exceeds some `target OD`. The Pioreactor improves upon this simple procedure by introducing a dynamic controller that will control _how much_ volume to exchange upon each cycle. This means that there needs to be no manual tuning after starting the algorithm. (Traditional turbidostats need to be tuned to adapt to the growth of the culture: either the volume exchanged or the frequency of exchanges). A `max volume` parameter needs to be set, and the PID Turbidostat algorithm will choose some value between 0 and `max volume`, and run a cycle every `duration` minutes. 
 
 
-## PID Morbidostat
+### PID Morbidostat
 **Requires:**
  - 3 peristaltic pumps:
    - 1 media pump
@@ -52,3 +54,18 @@ By introducing another pump (labelled "alt media"), another dimension of experim
 
 In the Pioreactor software, the transition between environments is controlled by observing the growth rate, and artificially keeping it suppressed (set to be `target growth rate`) by dynamically adjusting the ratio between the original media and the alternative media when a pump cycle is run. A pump cycle is run every `duration` minutes. Another parameter is the `target OD`, which should be low to keep the culture in a state of nutrient abundance (so that the _primary_ evolutionary pressure is the alternative media adaptation). 
 
+## How to change the dosing algorithm?
+
+In order to change the dosing algorithm, the dosing events must first be started. You can see this on the Pioreactor's edit pop-up:
+
+[[https://user-images.githubusercontent.com/884032/105217071-661a9a80-5b21-11eb-91a3-39fc1390f95e.png|width=450px]]
+
+*Start the job if not already started*
+
+[[https://user-images.githubusercontent.com/884032/105217075-66b33100-5b21-11eb-9922-3ce4553fcba6.png|width=450px]]
+
+Next, in the *Settings* tab, under the heading *Dosing algorithm*, click on *Change dosing algorithm*:
+
+[[https://user-images.githubusercontent.com/884032/105217327-b691f800-5b21-11eb-8bf3-053b75a239cf.png|width=450px]]
+
+From this model, you can start a new dosing algorithm with given settings. 
