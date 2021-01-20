@@ -1,3 +1,15 @@
+
+   * [Installation](#installation)
+      * [Setting up your RaspberryPi](#setting-up-your-raspberrypi)
+      * [Setting up the Pioreactor software on the RaspberryPi](#setting-up-the-pioreactor-software-on-the-raspberrypi)
+         * [Initial setup of your cluster](#initial-setup-of-your-cluster)
+         * [Adding workers to your cluster](#adding-workers-to-your-cluster)
+            * [From the web UI](#from-the-web-ui)
+            * [From the command line](#from-the-command-line)
+   * [Troubleshooting](#troubleshooting)
+
+
+
 # Installation
 
 
@@ -86,7 +98,7 @@ On the leader, the command `pio add-pioreactor <new name>` should install the so
 
 
 
-## Troubleshooting
+# Troubleshooting
 
 1. My Rpi won't connect to my Wifi.
   - Some RaspberryPis can't connect to Wifi natively, and some RaspberryPis can only connect to 2.4GHz connections. See table below:
