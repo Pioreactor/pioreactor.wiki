@@ -1,4 +1,4 @@
-## Dosing Algorithms
+# Dosing Algorithms
 
 When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. The Pioreactor is preprogrammed with the following dosing algorithms. In the below algorithms, values highlighted `like so` are configurable. 
 
@@ -54,7 +54,7 @@ By introducing another pump (labelled "alt media"), another dimension of experim
 
 In the Pioreactor software, the transition between environments is controlled by observing the growth rate, and artificially keeping it suppressed (set to be `target growth rate`) by dynamically adjusting the ratio between the original media and the alternative media when a pump cycle is run. A pump cycle is run every `duration` minutes. Another parameter is the `target OD`, which should be low to keep the culture in a state of nutrient abundance (so that the _primary_ evolutionary pressure is the alternative media adaptation). 
 
-## How to change the dosing algorithm?
+# How to change the dosing algorithm?
 
 In order to change the dosing algorithm, the dosing events must first be started. You can see this on the Pioreactor's edit pop-up:
 
