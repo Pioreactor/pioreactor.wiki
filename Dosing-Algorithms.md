@@ -1,3 +1,12 @@
+
+   * [Dosing Algorithms](#dosing-algorithms)
+       * [Sleep](#sleep)
+       * [Chemostat](#chemostat)
+       * [PID Turbidostat](#pid-turbidostat)
+       * [PID Morbidostat](#pid-morbidostat)
+   * [How to change the dosing algorithm?](#how-to-change-the-dosing-algorithm)
+
+
 # Dosing Algorithms
 
 When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. The Pioreactor is preprogrammed with the following dosing algorithms. In the below algorithms, values highlighted `like so` are configurable. 
