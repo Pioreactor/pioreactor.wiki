@@ -68,7 +68,7 @@ You can decide on your Pioreactor cluster - it may be helpful to review the diff
 
  - Leader, and is also a worker: use this option if you want to use Pioreactor hardware with this RaspberryPi.
 ```
-wget -O install_pioreactor_leader_as_worker.sh https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4df296545be0844ced3855/raw/install_pioreactor_leader_as_worker.sh && bash ./install_pioreactor_leader_as_worker.sh
+bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4df296545be0844ced3855/raw/install_pioreactor_leader_as_worker.sh)
 ```
 
  - Leader only: this option is if you plan to have other RaspberryPi(s) use the Pioreactor hardware.
