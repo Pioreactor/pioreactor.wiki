@@ -103,4 +103,8 @@ On the leader, the command `pio add-pioreactor <new name>` should install the so
 1. My Rpi won't connect to my Wifi.
   - Some RaspberryPis can't connect to Wifi natively, and some RaspberryPis can only connect to 2.4GHz connections. See table below:
 ![Rpi and wifi](https://user-images.githubusercontent.com/884032/105118696-e945dd00-5a9c-11eb-91f5-0cc77cdc1422.png)
-  - If connecting to a 5GHz wifi connection, you _need_ the to supply a valid country code. See the list here: <https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/>
+  - If connecting to a 5GHz wifi connection, you _need_ to supply a valid country code. See the list here: <https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/>
+
+2. "I accidentally missed the prompt to enter a Pioreactor name on installation of leader / want to change it"
+ - Easiest solution is to start over: reflashing the OS onto the microSD card will remove all previous data, and you can try again.
+
