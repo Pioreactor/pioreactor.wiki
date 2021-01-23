@@ -106,7 +106,7 @@ On the leader, the command `pio add-pioreactor <new name>` should install the so
    - Some RaspberryPis can't connect to Wifi natively, and some RaspberryPis can only connect to 2.4GHz connections. See table below:
 ![Rpi and wifi](https://user-images.githubusercontent.com/884032/105118696-e945dd00-5a9c-11eb-91f5-0cc77cdc1422.png)
    - If connecting to a 5GHz wifi connection, you _need_ to supply a valid country code. See the list here: <https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/>
-   - is your Wifi hidden? Within the brackets { ... } add a new line `scan_ssid=1`, so it may look like:
+   - is your Wifi hidden? Within the brackets { ... } of the `wpa_supplicant.txt` file, add a new line `scan_ssid=1`, so it may look like:
 ```
 network={
  ssid="<network name>"
