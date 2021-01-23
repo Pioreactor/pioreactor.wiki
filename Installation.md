@@ -38,7 +38,7 @@ If your RaspberryPi is already set up, you can skip this step and move to [Setti
  2. After the verifying step, remove the microSD card, but then put it back into the computer (we have more to edit on it). 
  3. In the microSD's main folder (called `boot`), add the following two files:
     1. An *empty* file called `ssh` (Note: there is no file extension)
-    2. A file called `wpa_supplicant.conf` with the following contents:
+    2. A file called `wpa_supplicant.conf` with the following contents, using an appropriate text editor program (see [Troubleshooting](#Troubleshooting):
 ```
 country=CA # Your 2-digit country code, ex: CA, GB, US, ...
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -54,13 +54,15 @@ network={
 
 ## Setting up the Pioreactor software on the RaspberryPi
 
-If you are looking to add your new Pioreactor to an *existing* cluster of Pioreactors, see section [https://github.com/Pioreactor/pioreactor/wiki/Installation/_edit#adding-workers-to-your-cluster] below. To start a new cluster (even a cluster of a single Pioreactor!), start below:
+If you are looking to add your new Pioreactor to an *existing* cluster of Pioreactors, see [section](https://github.com/Pioreactor/pioreactor/wiki/Installation/_edit#adding-workers-to-your-cluster) below. To start a new cluster (even a cluster of a single Pioreactor!), start below:
 
 ### Initial setup of your cluster
 
 6. After a minute or so, your RaspberryPi should be successfully connected to your Wifi network. 
    - If using your computer's command line, type `ssh pi@raspberrypi.local`. When prompted for a password, enter `raspberry` (Note: since it is a password, it won't show up when you type characters - that's normal)
    - or if using [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/), enter the following. `port`: `22`, and `host name`: `raspberrypi.local`. When prompted, used the credentials `user`: `pi`, `password`: `raspberry`.
+
+Note: if experiencing problems with above, see [Troubleshooting](#Troubleshooting) below
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
@@ -76,7 +78,7 @@ bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4
 wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
 ```
 
-After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `<you Pioreactors permanent name>.local` in a web browser on your network to visit the UI. 
+After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `http://<your Pioreactors permanent name>.local` in a web browser to visit the Pioreactor UI. (Not working? See [Troubleshooting](#Troubleshooting) below)
 
 ### Adding workers to your cluster
 
@@ -101,10 +103,34 @@ On the leader, the command `pio add-pioreactor <new name>` should install the so
 # Troubleshooting
 
 1. My Rpi won't connect to my Wifi.
-  - Some RaspberryPis can't connect to Wifi natively, and some RaspberryPis can only connect to 2.4GHz connections. See table below:
+   - Some RaspberryPis can't connect to Wifi natively, and some RaspberryPis can only connect to 2.4GHz connections. See table below:
 ![Rpi and wifi](https://user-images.githubusercontent.com/884032/105118696-e945dd00-5a9c-11eb-91f5-0cc77cdc1422.png)
-  - If connecting to a 5GHz wifi connection, you _need_ to supply a valid country code. See the list here: <https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/>
+   - If connecting to a 5GHz wifi connection, you _need_ to supply a valid country code. See the list here: <https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2/>
+   - is your Wifi hidden? Within the brackets { ... } add a new line `scan_ssid=1`, so it may look like:
+```
+network={
+ ssid="<network name>"
+ psk="<password>"
+ scan_ssid=1
+}
+```
+  - Check out some other possibilities here: https://community.octoprint.org/t/wifi-setup-and-troubleshooting/184#heading--troubleshooting
 
-2. "I accidentally missed the prompt to enter a Pioreactor name on installation of leader / want to change it"
- - Easiest solution is to start over: reflashing the OS onto the microSD card will remove all previous data, and you can try again.
+2. I accidentally missed the prompt to enter a Pioreactor name on installation of leader (or I want to change it)
+   - Easiest solution is to start over: reflashing the OS onto the microSD card will remove all previous data, and you can try again.
 
+3. `http://<your Pioreactors permanent name>.local` in a web browser is not showing up
+   - First, confirm that the spelling in the url is correct.
+   - Are you on an older Windows machine? You may need to install a service: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview#microsoft-windows-914263-8
+
+4. What's an appropriate text editor?
+
+From friends at the OctoPrint [forum](https://community.octoprint.org/t/wifi-setup-and-troubleshooting/184#heading--wrong-text-editor):
+
+> Some text editors, including Apple's TextEdit (included with macOS) and WordPad (included with Windows) make changes to the files you edit which render them unusable by the Pi's Raspian operating system. (I've heard that Windows NotePad can also cause problems, but have not personally verified that). There are several good, free options out there you can download with will avoid these problems.
+
+> For the Mac, I use BBEdit 635 (after 30 days, the freely downloaded version reverts to a limited demonstration version, but that limited version still does everything you need it to to edit files on your Pi.)
+
+> For Windows, one of the more popular choices is NotePad++ 1.3k. (also free)
+
+> Note that if the file has already been edited with an inappropriate text editor, your best bet is starting over with a clean, unedited copy of that file. Simply editing it again with the correct editor is unlikely to fix the damage.
