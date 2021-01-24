@@ -66,16 +66,16 @@ Note: if experiencing problems with above, see [Troubleshooting](#Troubleshootin
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
-You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). *Copy and paste* one of the following into your RaspberryPi's command line. **Important:** you will be prompted to enter a new permanent name for the Pioreactor. For this initial Pioreactor (which will default to be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`.  
+You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). *Copy and paste* one of the following into your RaspberryPi's command line. **Important:** you will be prompted to enter a new permanent hostname for the Pioreactor. For this initial Pioreactor (which will default to be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`. This new hostname means that instead of `raspberrypi.local` to connect for SSH/PuTTy, you'll use `<your new name>.local` to connect. 
 
- - Leader, and is also a worker: use this option if you want to use Pioreactor hardware with this RaspberryPi.
+ - Leader, and is a worker: use this option if you want to use Pioreactor hardware with this RaspberryPi.
 ```
 bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4df296545be0844ced3855/raw/install_pioreactor_leader_as_worker.sh)
 ```
 
  - Leader only: this option is if you plan to have other RaspberryPi(s) use the Pioreactor hardware.
 ```
-wget -O install_pioreactor_as_leader.sh https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh && bash ./install_pioreactor_as_leader.sh
+bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh)
 ```
 
 After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `http://<your Pioreactors permanent name>.local` in a web browser to visit the Pioreactor UI. (Not working? See [Troubleshooting](#Troubleshooting) below)
