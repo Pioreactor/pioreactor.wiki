@@ -78,7 +78,7 @@ bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4
 bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh)
 ```
 
-After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `http://<your Pioreactors permanent name>.local` in a web browser to visit the Pioreactor UI. (Not working? See [Troubleshooting](#Troubleshooting) below)
+After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `http://<your Pioreactors permanent name>.local` in a web browser to visit the Pioreactor UI. (Not working? See [Troubleshooting](#Troubleshooting) below). While on the webpage, try clicking the button on top of the Pioreactor hat. 
 
 ### Adding workers to your cluster
 
