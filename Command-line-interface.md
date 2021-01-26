@@ -3,11 +3,6 @@ For those interesting, you can use the command line to interact with the Pioreac
 ### Worker commands
 Interacting with the Pioreactor on the worker are through the `pio` command line tool. Available arguments are:
 
-```
-  logs
-  kill
-  run
-```
 
  - `pio logs` will produce a stream of recent logs events. Logs are stored in `/var/log/pioreactor.log`. 
  - `pio kill <job>` will safely terminate a `<job>`.  
@@ -17,12 +12,6 @@ Interacting with the Pioreactor on the worker are through the `pio` command line
 
 The leader computer interacts with the worker computers using the `pios` command. Unless otherwise noted, the `pios` will target all worker computers (see `--units` to change this). Available `pios` commands on the leader computer are the following:
 
-```
-  kill
-  run
-  sync
-  sync-configs
-```
  - `pios kill <process>`: terminate the process `<process>` on the workers. Ex: `pios kill io_controlling`
  - `pios run <job>`: on each worker, run the job `<job>` in the background. Job specific arguments can be specified after. Ex: `pios run add_media --ml 1`
  - `pios sync`: pull the latest code from the `pioreactor` repository on each unit, install the latest code, and deploy the config.ini files. 
