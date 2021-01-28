@@ -1,10 +1,10 @@
 Pioreactors are able to be used as individual units, or in concert with other Pioreactors. In either case, some RaspberryPi on the network needs to be assigned as a _leader_. The leader unit controls other Pioreactors (and that may include itself), stores the database, hosts the PioreactorUI, and is the interface between users and the hardware. 
 
-A leader will communicate and control the all _workers_ (non-leader Pioreactors) in the _inventory_. The inventory is a list, defined in `config.ini`, of available workers. For example, when you want to remove a Pioreactor from your cluster temporarily, you can enable/disable it as part of your available inventory in `config.ini`.
+A leader will communicate and control the all _workers_ (non-leader Pioreactors) in the _inventory_. The inventory is a list, defined in `config.ini`, of available workers. For example, when you want to remove a Pioreactor from your cluster temporarily, you can disable it as part of your available inventory in `config.ini`.
 
 ![](https://user-images.githubusercontent.com/884032/103158311-5316e380-478a-11eb-9425-6bb0df079d58.png)
 
-For single Pioreactors, the leader is also the (only) worker. When used in concert with others, a leader can be assigned (and need not be a worker). 
+For solo Pioreactors, the leader is also the (only) worker. When used in concert with others, a leader can be assigned (and need not be a worker). 
 
 ### Possible cluster topologies
 
@@ -31,3 +31,7 @@ To tell the cluster which computer is the leader, you edit the `config.ini`'s `l
 Inventory is assigned in `config.ini` under `inventory`: 
 
 ![](https://user-images.githubusercontent.com/884032/103158311-5316e380-478a-11eb-9425-6bb0df079d58.png)
+
+### Adding new workers
+
+See the instructions [here](https://github.com/Pioreactor/pioreactor/wiki/Installation#installation) to set up your RaspberryPi, and worker-specific installation instructions are [here](https://github.com/Pioreactor/pioreactor/wiki/Installation#adding-workers-to-your-cluster).
