@@ -14,7 +14,9 @@ We've designed the hardware and software to be compatible with any RaspberryPi t
 ### Data storage, access and recovery
 
 #### Where are logs stored?
-1. For the logs that you see in the Log Table in the *Experiment Overview* page, these can be download on the *Download experiment data* page in the Pioreactor UI. Other logs are also available, including dosing logs and dosing algorithm change-logs. 
+1. For the logs that you see in the Log Table in the *Experiment Overview* page, these can be download on the *Download experiment data* page in the Pioreactor UI. Other logs are also available, including dosing event and algorithm change-logs. 
+
+Specific, more granular logs per Pioreactor are available in `/var/log/pioreactor.log` on the RaspberryPis. 
 
 #### How do I access the raw data?
 
