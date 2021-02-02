@@ -1,12 +1,13 @@
 For those interesting, you can use the command line to interact with the Pioreactors. This is called the command line interface (CLI). Log onto either the [leader or worker](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory) and you can execute the following commands.  
 
 ### Worker commands
-Interacting with the Pioreactor on the worker are through the `pio` command line tool. Available arguments are:
-
+Interacting with the Pioreactor on the command line are through the `pio` tool. Available arguments are:
 
  - `pio logs` will produce a stream of recent logs events. Logs are stored in `/var/log/pioreactor.log`. 
  - `pio kill <job>` will safely terminate a `<job>`.  
  - `pio run <job> <options>` will run the `<job>`. Each job has specific command line arguments.
+ - `pio version` print the version of the PioreactorApp software.
+ - `pio update` will update the software to the latest version. 
 
 ### Leader commands 
 
