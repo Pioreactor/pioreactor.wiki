@@ -13,4 +13,5 @@ If you plan on running an experiment with dosing pumps, the Next screen will hel
 
 ### Start activities
 
-On the _Pioreactors_ page, you should see at least one Pioreactor under _Active Pioreactors_. Using the "Edit" Button 
+On the _Pioreactors_ page, you should see at least one Pioreactor under _Active Pioreactors_. Using the "Edit" button, you can start an activity. Once started, jobs can also be _paused_ (and then _resumed_) and _stopped_. Pausing is a good alternative if you want to temporarily halt any work that an activity is doing. 
+
