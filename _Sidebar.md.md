@@ -1,6 +1,7 @@
 - Getting Started
   - [What is a Pioreactor?](https://github.com/Pioreactor/pioreactor/wiki)
   - [Installation](https://github.com/Pioreactor/pioreactor/wiki/Installation)
+  - [Starting an experiment, activities, and collecting data](https://github.com/Pioreactor/pioreactor/wiki/Starting-an-experiment,-start-activities,-and-collect-data)
   - [Configuration via config.ini](https://github.com/Pioreactor/pioreactor/wiki/Configuration-via-config.ini)
   - [Leaders, workers, and inventory](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory)
   - [Customizing the UI](https://github.com/Pioreactor/pioreactor/wiki/Customizing-the-Experiment-Overview-and-Relabelling-Pioreactors)
