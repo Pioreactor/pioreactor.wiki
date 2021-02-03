@@ -4,6 +4,9 @@ The overall picture of the Pioreactor "ecosystem" looks like this:
 
 [[https://user-images.githubusercontent.com/884032/101302610-0cc50900-380a-11eb-9330-c689712a1c2b.png|width=600px]]
 
+Looking closer at the internals:
+
+[[https://user-images.githubusercontent.com/884032/106768972-7bf08b00-660a-11eb-9d91-102f77e724b9.png|width=600px]]
 
 ### Jobs and threads
 
