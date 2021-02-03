@@ -1,3 +1,17 @@
+Table of Contents
+=================
+
+  * [RaspberryPi Hardware](#raspberrypi-hardware)
+     * [What RaspberryPi hardware can I use? I see RaspberryPi 1, 2, 3, A, B, +, Zero - it's confusing!](#what-raspberrypi-hardware-can-i-use-i-see-raspberrypi-1-2-3-a-b--zero---its-confusing)
+     * [Do I need any cooling for the RaspberryPi?](#do-i-need-any-cooling-for-the-raspberrypi)
+     * [Could a RaspberryPi-compatible board work, like Rock Pi 4?](#could-a-raspberrypi-compatible-board-work-like-rock-pi-4)
+  * [Data storage, access and recovery](#data-storage-access-and-recovery)
+     * [Where are logs stored?](#where-are-logs-stored)
+     * [How do I access raw experiment data?](#how-do-i-access-raw-experiment-data)
+     * [My microSD card is corrupted - what can I do?](#my-microsd-card-is-corrupted---what-can-i-do)
+
+
+
 
 ## RaspberryPi Hardware
 
