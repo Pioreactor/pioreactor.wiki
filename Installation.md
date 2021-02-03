@@ -78,7 +78,7 @@ bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/a910ac742a4
 bash <(wget -qO- https://gist.githubusercontent.com/CamDavidsonPilon/bf8eef724afdb733946beb19a7a02320/raw/install_pioreactor_as_leader.sh)
 ```
 
-After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `http://<your Pioreactors permanent name>.local` in a web browser to visit the Pioreactor UI. (Not working? See [Troubleshooting](#Troubleshooting) below). While on the webpage, try clicking the button on top of the Pioreactor hat. 
+After installation completes, the RaspberryPi will reboot. After a few moments, your Pioreactor is ready to go. Navigate to `http://pioreactor.local` in a web browser to visit the Pioreactor UI. (Not working? See [Troubleshooting](#Troubleshooting) below). While on the webpage, try clicking the button on top of the Pioreactor hat. 
 
 ### Adding workers to your cluster
 
@@ -119,7 +119,7 @@ network={
 2. I accidentally missed the prompt to enter a Pioreactor name on installation of leader (or I want to change it)
    - Easiest solution is to start over: reflashing the OS onto the microSD card will remove all previous data, and you can try again.
 
-3. `http://<your Pioreactors permanent name>.local` in a web browser is not showing up
+3. `http://pioreactor.local` in a web browser is not showing up
    - First, confirm that the spelling in the url is correct.
    - Are you on an older Windows machine? You may need to install a service: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview#microsoft-windows-914263-8
 
