@@ -7,13 +7,13 @@ Interacting with the Pioreactor on the command line are through the `pio` tool. 
  - `pio kill <job>` will safely terminate a `<job>`.  
  - `pio run <job> <options>` will run the `<job>`. Each job has specific command line arguments.
  - `pio version` print the version of the PioreactorApp software.
- - `pio update` will update the software to the latest version. 
+ - `pio update` will update the software to the latest version: adding `--ui` will update the PioreactorUI and adding `--app` will upgrade the PioreactorApp.
 
 ### Leader commands 
 
 The leader computer interacts with the worker computers using the `pios` command. Unless otherwise noted, the `pios` will target all worker computers (see `--units` to change this). Available `pios` commands on the leader computer are the following:
 
- - `pios kill <process>`: terminate the process `<process>` on the workers. Ex: `pios kill io_controlling`
+ - `pios kill <process> [<process>...]`: terminate the process `<process>` on the workers. Ex: `pios kill dosing_control`. Multiple jobs can be killed, ex: `pios kill stirring dosing_control`
  - `pios run <job>`: on each worker, run the job `<job>` in the background. Job specific arguments can be specified after. Ex: `pios run add_media --ml 1`
  - `pios sync`: pull the latest code from the `pioreactor` repository on each unit, install the latest code, and deploy the config.ini files. 
  - `pios sync-configs`: deploy the config.ini files to workers.
