@@ -1,3 +1,7 @@
+
+
+
+
 ### RaspberryPi Hardware
 
 #### What RaspberryPi hardware can I use? I see RaspberryPi 1, 2, 3, A, B, +, Zero - it's confusing! 
@@ -10,6 +14,14 @@ We've designed the hardware and software to be compatible with any RaspberryPi t
   - RaspberryPi 4 B
 
 **Note**: RaspberryPi Zero W is on the list above, and is very low cost compared to the others. They can absolutely be used for Pioreactors _as workers_ - we don't recommend them to be your _leader_ (need to know what there terms mean? Here's an introduction to [leader and workers](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory)). As workers, RaspberryPi Zero W perform well, but will respond slower to manual commands. 
+
+#### Do I need any cooling for the RaspberryPi?
+
+Nope, you shouldn't, unless you are hooking up an external monitor. 
+
+#### Could a RaspberryPi-compatible board work, like Rock Pi 4? 
+
+Probably. We haven't tested them, but so long as i) the GPIO pins are identical, and ii) Raspian can be installed, it should work. 
 
 ### Data storage, access and recovery
 
