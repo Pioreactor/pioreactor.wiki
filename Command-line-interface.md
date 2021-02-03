@@ -7,7 +7,7 @@ Interacting with the Pioreactor on the command line are through the `pio` tool. 
  - `pio kill <job> [<job>...]` will safely terminate a `<job>`.  Can kill multiple jobs, ex: `pio kill stirring dosing_control`
  - `pio run <job> <options>` will run the `<job>`. Each job has specific command line arguments.
  - `pio version` print the version of the PioreactorApp software.
- - `pio update` will update the software to the latest version: adding `--ui` will update the PioreactorUI and adding `--app` will upgrade the PioreactorApp.
+ - `pio update` will update the software to the latest version: adding `--app` will upgrade the PioreactorApp.
 
 ### Leader commands 
 
@@ -28,5 +28,5 @@ The leader also has their own unique set of `pio` commands (these commands do no
  - `pio mqtt`: tail the MQTT broker. 
  - `pio run <job>`: run a leader-specific job (ex: `log_aggregating`).
  - `pio add-pioreactor <new name>`: add a Pioreactor to your cluster, with given (unique) name. Need a blank RPi on the network first. See instructions [here](https://github.com/Pioreactor/pioreactor/wiki/Installation).
-
+ - `pio update` will update the software to the latest version: adding `--ui` will update the PioreactorUI and adding `--app` will upgrade the PioreactorApp.
 
