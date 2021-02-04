@@ -66,7 +66,7 @@ Note: if experiencing problems with above, see [Troubleshooting](#Troubleshootin
 
 7. If shown a new command line: congrats! You've successfully logged into your new RaspberryPi!
 
-You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). *Copy and paste* one of the following into your RaspberryPi's command line. **Important:** you will be prompted to enter a new permanent hostname for the Pioreactor. For this initial Pioreactor (which will default to be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`. This new hostname means that instead of `raspberrypi.local` to connect for SSH/PuTTy, you'll use `<your new name>.local` to connect. 
+You can decide on your Pioreactor cluster - it may be helpful to review the different clusters [here](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory#possible-cluster-topologies). *Copy and paste* one of the following into your RaspberryPi's command line. **Important:** you will be prompted to enter a new permanent hostname for the Pioreactor. For this initial Pioreactor (which will default to be the leader), we suggest either `leader`, `pioreactor`, or `pioreactor1`. We also suggest not having spaces, apostrophes, or dashes in your hostname. Note that this new hostname means that instead of `raspberrypi.local` to connect for SSH/PuTTy, you'll use `<your new hostname>.local` to connect. 
 
  - Leader, and is a worker: use this option if you want to use Pioreactor hardware with this RaspberryPi.
 ```
