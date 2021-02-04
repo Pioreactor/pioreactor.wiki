@@ -38,7 +38,7 @@ If your RaspberryPi is already set up, you can skip this step and move to [Setti
  2. After the verifying step, remove the microSD card, but then put it back into the computer (we have more to edit on it). 
  3. In the microSD's main folder (called `boot`), add the following two files:
     1. An *empty* file called `ssh` (Note: there is no file extension)
-    2. A file called `wpa_supplicant.conf` with the following contents. Important: Do not use WordPad (Windows) or TextEdit (MacOS X) for this, those editors are known to mangle the file, making configuration fail. Use something like Notepad++, Atom or VSCode instead or at the very least heed the warnings in the file.(see [Troubleshooting](#Troubleshooting) below):
+    2. A file called `wpa_supplicant.conf` with the following contents. **Important: Do not use WordPad (Windows) or TextEdit (MacOS X) for this, those editors are known to mangle the file, making configuration fail.** Use something like Notepad++, Atom or VSCode instead or at the very least heed the warnings in the file.(see [Troubleshooting](#Troubleshooting) below):
 ```
 country=CA # Your 2-digit country code, ex: CA, GB, US, ...
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
