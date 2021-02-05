@@ -43,3 +43,6 @@ On `pios sync`, the leader copy its own shared `config.ini` to the units' shared
 
 21. **[Naming]** I've used both naming schemes `pioreactor<N>` and `<N>`: the latter in the db and MQTT, and the former in the UI, and both in the config. It's time to formalize this: I think we should pick `<hostname>` - whatever that is. The user can choose their naming scheme (we recommend `pioreactor<N>`) and this will show up everywhere: UI, config settings, `config_<name>.ini`, etc. 
 
+22. **[Logging]** leaning on Python's `logging` module, a worker will write logs locally to `/var/log/pioreactor.log` at a low [level](https://docs.python.org/3/library/logging.html#logging-levels), and these are also sent to MQTT's `pioreactor/<unit>/<exp>/logs/app`. On the leader, messages on this topic are streamed into the SQL table `logs`. This way, if a user needs a printout of _all_ Pioreactor activity, it's found in a single table in the DB. Unfortunately, there is i) delay between logging event and storage, ii) a few pieces of tech between logging and final storage that could break. But, we have to use tech to get logs aggregated from multiple computers. 
+
+For the UI, there is a separate MQTT topic that is read from: `pioreactor/<unit>/<exp>/app_logs_for_ui`. 
