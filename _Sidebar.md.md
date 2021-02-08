@@ -5,8 +5,8 @@
   - [Configuration via config.ini](https://github.com/Pioreactor/pioreactor/wiki/Configuration-via-config.ini)
   - [Leaders, workers, and inventory](https://github.com/Pioreactor/pioreactor/wiki/Leaders,-workers-and-inventory)
   - [Customizing the UI](https://github.com/Pioreactor/pioreactor/wiki/Customizing-the-Experiment-Overview-and-Relabelling-Pioreactors)
-  - [Dosing Algorithms](https://github.com/Pioreactor/pioreactor/wiki/Dosing-Algorithms)
-  - [LED Algorithms](https://github.com/Pioreactor/pioreactor/wiki/LED-algorithms)
+  - [Dosing automations](https://github.com/Pioreactor/pioreactor/wiki/Dosing-automations)
+  - [LED automations](https://github.com/Pioreactor/pioreactor/wiki/LED-automations)
   - [FAQs](https://github.com/Pioreactor/pioreactor/wiki/FAQs-and-%22How-do-I%22s)
 - Use cases
   - [Science educators who want to show their students hands on biology](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-science-educators-who-want-to-show-their-students-hands-on-biology)
