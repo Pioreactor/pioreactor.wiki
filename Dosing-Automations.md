@@ -1,15 +1,15 @@
 
-   * [Dosing Algorithms](#dosing-algorithms)
+   * [Dosing Automations](#dosing-automations)
        * [Sleep](#sleep)
        * [Chemostat](#chemostat)
        * [PID Turbidostat](#pid-turbidostat)
        * [PID Morbidostat](#pid-morbidostat)
-   * [How to change the dosing algorithm?](#how-to-change-the-dosing-algorithm)
+   * [How to change the dosing automation?](#how-to-change-the-dosing-automation)
 
 
-# Dosing Algorithms
+# Dosing Automation
 
-When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. The Pioreactor is preprogrammed with the following dosing algorithms. In the below algorithms, values highlighted `like so` are configurable. 
+When pairing the Pioreactor with dosing pumps, there are new capabilities and experiments you can run. The Pioreactor is preprogrammed with the following dosing automations. In the below automations, values highlighted `like so` are configurable. 
 
 - [Sleep](#sleep)
 - [Chemostat](#chemostat)
@@ -21,7 +21,7 @@ When pairing the Pioreactor with dosing pumps, there are new capabilities and ex
 **Requires:**
 None
 
-The Sleep algorithm is the simplest algorithm: doing nothing. The algorithm will still "wake up" every `duration` minutes, but does nothing. 
+The sleep automation is the simplest automation: doing nothing. The automation will still "wake up" every `duration` minutes, but does nothing. 
 
 ### Chemostat
 **Requires:**
@@ -32,7 +32,7 @@ The Sleep algorithm is the simplest algorithm: doing nothing. The algorithm will
    - 1 labelled "waste"
    - 1 labelled "media"
 
-The chemostat algorithm is the second simplest dosing algorithm. Every `duration` minutes, the media and waste pumps run and exchange `volume` (mL) of liquid inside the Pioreactor. Initially, the culture is growing and consuming nutrients and energy. Eventually, a nutrient will become scarce and will stall growing. Upon a pump refresh, this _growth-limiting_ nutrient becomes abundant once again, and the culture can grow, up until consuming all of it again and stalling growth. Thus, the bioreactor enters into a nutrient _near_-equilibrium (hence the term "chemostat", for "chemical-static"). However, more long-term, because the culture is under an evolutionary pressure to grow, adaptions will occur that will improve the acquisition or utilization of the growth-limiting nutrient.
+The chemostat automation is the second simplest dosing automation. Every `duration` minutes, the media and waste pumps run and exchange `volume` (mL) of liquid inside the Pioreactor. Initially, the culture is growing and consuming nutrients and energy. Eventually, a nutrient will become scarce and will stall growing. Upon a pump refresh, this _growth-limiting_ nutrient becomes abundant once again, and the culture can grow, up until consuming all of it again and stalling growth. Thus, the bioreactor enters into a nutrient _near_-equilibrium (hence the term "chemostat", for "chemical-static"). However, more long-term, because the culture is under an evolutionary pressure to grow, adaptions will occur that will improve the acquisition or utilization of the growth-limiting nutrient.
 
 
 
@@ -45,7 +45,7 @@ The chemostat algorithm is the second simplest dosing algorithm. Every `duration
    - 1 labelled "waste"
    - 1 labelled "media"
 
-First, what is a turbidostat? A turbidostat ("turbidity-static") tries to keep the turbidity (also called optical density, or OD), constant over time. This is usually accomplished by taking frequent measurements of the turbidity, and performing a set media/waste pump cycle when the optical density exceeds some `target OD`. The Pioreactor improves upon this simple procedure by introducing a dynamic controller that will control _how much_ volume to exchange upon each cycle. This means that there needs to be no manual tuning after starting the algorithm. (Traditional turbidostats need to be tuned to adapt to the growth of the culture: either the volume exchanged or the frequency of exchanges). A `max volume` parameter needs to be set, and the PID Turbidostat algorithm will choose some value between 0 and `max volume`, and run a cycle every `duration` minutes. 
+First, what is a turbidostat? A turbidostat ("turbidity-static") tries to keep the turbidity (also called optical density, or OD), constant over time. This is usually accomplished by taking frequent measurements of the turbidity, and performing a set media/waste pump cycle when the optical density exceeds some `target OD`. The Pioreactor improves upon this simple procedure by introducing a dynamic controller that will control _how much_ volume to exchange upon each cycle. This means that there needs to be no manual tuning after starting the automation. (Traditional turbidostats need to be tuned to adapt to the growth of the culture: either the volume exchanged or the frequency of exchanges). A `max volume` parameter needs to be set, and the PID Turbidostat automation will choose some value between 0 and `max volume`, and run a cycle every `duration` minutes. 
 
 
 ### PID Morbidostat
@@ -63,9 +63,9 @@ By introducing another pump (labelled "alt media"), another dimension of experim
 
 In the Pioreactor software, the transition between environments is controlled by observing the growth rate, and artificially keeping it suppressed (set to be `target growth rate`) by dynamically adjusting the ratio between the original media and the alternative media when a pump cycle is run. A pump cycle is run every `duration` minutes. Another parameter is the `target OD`, which should be low to keep the culture in a state of nutrient abundance (so that the _primary_ evolutionary pressure is the alternative media adaptation). 
 
-# How to change the dosing algorithm?
+# How to change the dosing automation?
 
-In order to change the dosing algorithm, the dosing events must first be started. You can see this on the Pioreactor's edit pop-up:
+In order to change the dosing automation, the dosing events must first be started. You can see this on the Pioreactor's edit pop-up:
 
 [[https://user-images.githubusercontent.com/884032/105217071-661a9a80-5b21-11eb-91a3-39fc1390f95e.png|width=450px]]
 
@@ -73,7 +73,7 @@ In order to change the dosing algorithm, the dosing events must first be started
 
 [[https://user-images.githubusercontent.com/884032/105217075-66b33100-5b21-11eb-9922-3ce4553fcba6.png|width=450px]]
 
-Next, in the *Settings* tab, under the heading *Dosing algorithm*, click on *Change dosing algorithm*:
+Next, in the *Settings* tab, under the heading *Dosing automation*, click on *Change dosing automation*:
 
 [[https://user-images.githubusercontent.com/884032/105217327-b691f800-5b21-11eb-8bf3-053b75a239cf.png|width=450px]]
 
