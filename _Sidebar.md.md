@@ -9,6 +9,7 @@
   - [LED automations](https://github.com/Pioreactor/pioreactor/wiki/LED-automations)
   - [FAQs](https://github.com/Pioreactor/pioreactor/wiki/FAQs-and-%22How-do-I%22s)
 - Use cases
+  - [As an inline sensor for larger bioreactors](https://github.com/Pioreactor/pioreactor/wiki/As-an-inline-sensor-for-larger-bioreactors)
   - [Science educators who want to show their students hands on biology](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-science-educators-who-want-to-show-their-students-hands-on-biology)
   - [Starter cultures for homebrew](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-Starter-cultures-for-homebrew)
   - [Directed evolution of microbes](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-directed-evolution)
