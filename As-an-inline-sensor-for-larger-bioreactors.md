@@ -1,0 +1,5 @@
+The Pioreactor can be used as an inline sensor for larger bioreactor. All that's required is two peristaltic pumps with luer lock connections on one end, and connections into the larger bioreactor. The pumps are connected to the Pioreactor as "media" and "waste", so one as influx and the other as efflux, and their power supply is provided by the Pioreactor. The waste pump is turned on to near-max, and the media pump is turned on to anything less than the waste pump (this is to ensure the Pioreactor vial doesn't overflow). Stirring in the Pioreactor is also turned on. With this setup, the Pioreactor always contains a sample of the culture from the larger bioreactor, assuming the larger bioreactor is well mixed. As the cultures in the larger bioreactor grow, the Pioreactor can record measurements like cell density. 
+
+
+
+[[https://user-images.githubusercontent.com/884032/107784250-35d9ac80-6d19-11eb-96e4-c87b38d047ed.png|width=600px]]
