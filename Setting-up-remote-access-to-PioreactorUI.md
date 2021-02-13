@@ -2,11 +2,11 @@ If you would like to expose the PioreactorUI to view over the internet (no authe
 
 1. Sign up for ngrok - the free plan is all we need. 
 0. You'll needed to decide on a name that will be part of your custom url. After deciding, to `config.ini`, add 
-```
-[remote]
-ws_url=<some_name>ws.ngrok.io
-ngrok_authtoken=<you_ngrok_auth_token>
-```
+    ```
+    [remote]
+    ws_url=<some_name>ws.ngrok.io
+    ngrok_authtoken=<you_ngrok_auth_token>
+    ```
 1. Download app to the Pi: `wget -o ngrok.zip https://bin.equinox.io/c/4VmDzA7iaHb/ngrok-stable-linux-arm.zip`
 2. Unzip `unzip ngrok-stable-linux-arm.zip`
 3. Make `/opt/ngrok/` folder: `sudo mkdir /opt/ngrok`
