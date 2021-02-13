@@ -17,3 +17,4 @@
   - [Architecture](https://github.com/Pioreactor/pioreactor/wiki/Architecture)
   - [Command line interface](https://github.com/Pioreactor/pioreactor/wiki/Command-line-interface)
   - [Technical docs and decision log](https://github.com/Pioreactor/pioreactor/wiki/Technical-doc-and-decision-log)
+  - [Setting up remote access to PioreactorUI](https://github.com/Pioreactor/pioreactor/wiki/Setting-up-remote-access-to-PioreactorUI)
