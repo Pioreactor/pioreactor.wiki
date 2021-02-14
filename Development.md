@@ -1,4 +1,6 @@
-To install the pioreactor locally, it should be enough to clone the repo, and run `python3 setup.py install` locally. From here, jobs can be run (using a mocked GPIO) with `TESTING=1 HOSTNAME=testing_unit pio run <jobname>`
+## PioreactorApp
+
+To install the PioreactorApp locally, it should be enough to clone this repo, and run `python3 setup.py install` locally. From here, jobs can be run (using a mocked GPIO) with `TESTING=1 HOSTNAME=testing_unit pio run <jobname>`
 
 ### Testing
 
@@ -14,4 +16,10 @@ You probably need to set up MQTT locally. On OSX, homebrew can be used to instal
 log_dest file /Users/camerondavidson-pilon/.mosquitto/log
 ```
 
-Normal `mosquitto_pub` and `mosquitto_sub` work as well. 
+`mosquitto_pub` and `mosquitto_sub` work as well.
+
+
+## PioreactorUI
+
+See READMEs in https://github.com/pioreactor/pioreactorui (including the subfolders `client` and `backend`)
+
