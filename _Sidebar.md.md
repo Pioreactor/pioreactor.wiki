@@ -8,15 +8,15 @@
   - [Dosing automations](https://github.com/Pioreactor/pioreactor/wiki/Dosing-automations)
   - [LED automations](https://github.com/Pioreactor/pioreactor/wiki/LED-automations)
   - [FAQs](https://github.com/Pioreactor/pioreactor/wiki/FAQs-and-%22How-do-I%22s)
+- Advanced docs
+  - [Architecture](https://github.com/Pioreactor/pioreactor/wiki/Architecture)
+  - [Command line interface](https://github.com/Pioreactor/pioreactor/wiki/Command-line-interface)
+  - [Setting up remote access to PioreactorUI](https://github.com/Pioreactor/pioreactor/wiki/Setting-up-remote-access-to-PioreactorUI)
 - Use cases
   - [As an inline sensor for larger bioreactors](https://github.com/Pioreactor/pioreactor/wiki/As-an-inline-sensor-for-larger-bioreactors)
   - [Science educators who want to show their students hands on biology](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-science-educators-who-want-to-show-their-students-hands-on-biology)
   - [Starter cultures for homebrew](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-Starter-cultures-for-homebrew)
   - [Directed evolution of microbes](https://github.com/Pioreactor/pioreactor/wiki/Use-cases:-directed-evolution)
-- Advanced docs
-  - [Architecture](https://github.com/Pioreactor/pioreactor/wiki/Architecture)
-  - [Command line interface](https://github.com/Pioreactor/pioreactor/wiki/Command-line-interface)
-  - [Setting up remote access to PioreactorUI](https://github.com/Pioreactor/pioreactor/wiki/Setting-up-remote-access-to-PioreactorUI)
 - Development
   - [Development locally](https://github.com/Pioreactor/pioreactor/wiki/Development)
   - [Technical docs and decision log](https://github.com/Pioreactor/pioreactor/wiki/Technical-doc-and-decision-log)
