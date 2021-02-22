@@ -3,6 +3,8 @@
 <br />
 <br />
 
+> 💡 This wiki is deprecated, use our docs at [pioreactor.com](https://pioreactor.com/pages/documentation)
+
 
 The Pioreactor is an open-source, affordable, and extensible bioreactor platform. The goal is to enable biologists, educators, DIYers, biohackers, and enthusiasts to be able to reliably control and study microorganisms.
 
